@@ -30,7 +30,7 @@ category=Analysis
 icon=resources/icon.svg
 license=GPL-3.0-or-later
 tags=accessibility,r5,conveyal,transit,gtfs,travel time,isochrone,public transport,routing,java
-experimental=True
+experimental=False
 deprecated=False
 hasProcessingProvider=yes
 hasTranslations=yes
@@ -38,6 +38,7 @@ changelog=0.3.2
     * feat(scenarios): Export scenario to GTFS - saves a Build scenario file as a
       before/ and an after/ folder of GTFS feeds, each usable by Build R5 network;
       new lines go into their own frequency-based feed (#12).
+    * chore: the plugin is no longer flagged experimental.
     0.3.1
     * fix(population): PreparePopulationLayer failed on every run with
       ImportError (_get_python_executable was removed from core/dependencies
