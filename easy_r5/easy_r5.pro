@@ -8,6 +8,7 @@ SOURCES = easy_r5_plugin.py \
           algorithms/check_transit_data.py \
           algorithms/build_scenario.py \
           algorithms/compare_scenarios.py \
+          algorithms/export_scenario_gtfs.py \
           algorithms/run_competitive_accessibility.py \
           algorithms/summarize_accessibility_equity.py \
           algorithms/_matrix_base.py \

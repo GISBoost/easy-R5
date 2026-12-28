@@ -1175,4 +1175,63 @@ Ponownie uruchomienie 'Pobierz silnik R5 i Javę 21'.</translation>
         <translation>R5 wyczerpał pamięć (pamięć stosu {gb} GB, rozmiar partii {bs}). Zmniejsz rozmiar partii, przerzedź siatkę źródła lub zwiększ pamięć stosu Java w ustawieniach wtyczki.</translation>
     </message>
 </context>
+<context>
+    <name>ExportScenarioGtfs</name>
+    <message>
+        <source>Export scenario to GTFS</source>
+        <translation>Eksportuj scenariusz do GTFS</translation>
+    </message>
+    <message>
+        <source>Scenarios</source>
+        <translation>Scenariusze</translation>
+    </message>
+    <message>
+        <source>Saves a scenario as GTFS, so other tools (and other people) can use it.
+
+Writes two folders into OUTPUT_FOLDER: 'before' holds copies of the input feeds, 'after' holds the same feeds with the scenario applied. New lines go into a separate feed, easy_r5_scenario.zip. Either folder can be given to Build R5 network as it is; both must be empty before the run.
+
+SCENARIO is a file written by Build scenario. GTFS_FOLDER is the folder you build the network from (every .zip inside is used).
+
+New lines are frequency-based (frequencies.txt) and run every day within the date range of the input feeds. Removed routes lose their trips. A new speed rescales ride times and keeps dwell times. A new headway adds one frequency trip per direction on the busiest variant and removes the route's trips that start inside the window.
+
+Hand-written scenarios with other R5 modification types cannot be exported.</source>
+        <translation>Zapisuje scenariusz jako GTFS, żeby można go było użyć w innych narzędziach i przekazać innym.
+
+Tworzy w OUTPUT_FOLDER dwa foldery: 'before' zawiera kopie feedów wejściowych, 'after' te same feedy z zastosowanym scenariuszem. Nowe linie trafiają do osobnego feedu easy_r5_scenario.zip. Każdy z folderów można bez zmian podać do Zbuduj sieć R5; oba muszą być przed uruchomieniem puste.
+
+SCENARIO to plik zapisany przez Zbuduj scenariusz. GTFS_FOLDER to folder, z którego budujesz sieć (używany jest każdy .zip).
+
+Nowe linie są opisane częstotliwością (frequencies.txt) i kursują codziennie w zakresie dat feedów wejściowych. Usunięte linie tracą kursy. Nowa prędkość przeskalowuje czasy przejazdu i zachowuje czasy postoju. Nowa częstotliwość dodaje po jednym kursie częstotliwościowym na kierunek na najczęstszym wariancie i usuwa kursy linii rozpoczynające się w oknie.
+
+Ręcznie pisanych scenariuszy z innymi typami modyfikacji R5 nie da się wyeksportować.</translation>
+    </message>
+    <message>
+        <source>Scenario file</source>
+        <translation>Plik scenariusza</translation>
+    </message>
+    <message>
+        <source>Folder of GTFS feeds (every .zip inside is used)</source>
+        <translation>Folder z feedami GTFS (używany jest każdy .zip)</translation>
+    </message>
+    <message>
+        <source>Output folder (gets before/ and after/)</source>
+        <translation>Folder wynikowy (powstaną w nim before/ i after/)</translation>
+    </message>
+    <message>
+        <source>Before folder</source>
+        <translation>Folder before</translation>
+    </message>
+    <message>
+        <source>After folder</source>
+        <translation>Folder after</translation>
+    </message>
+    <message>
+        <source>Wrote {n} feed(s) to {p}</source>
+        <translation>Zapisano feedów: {n}, folder {p}</translation>
+    </message>
+    <message>
+        <source>No .zip GTFS feeds in folder: {}</source>
+        <translation>Brak feedów GTFS (.zip) w folderze: {}</translation>
+    </message>
+</context>
 </TS>
