@@ -8,7 +8,7 @@ A QGIS processing plugin for transit accessibility analysis on the
 cumulative-opportunity accessibility and isochrones over a departure-time window, computed inside
 QGIS with no R, no conda and no Docker.
 
-> **Status: 0.3.1, experimental.** All fifteen algorithms work; the travel-time matrix and
+> **Status: 0.3.2, experimental.** All sixteen algorithms work; the travel-time matrix and
 > accessibility are verified end-to-end (accessibility reproduces r5r's Gdańsk output
 > *exactly* — [`docs/notes/validation-gdansk.md`](docs/notes/validation-gdansk.md)).
 > New in 0.3.0, each verified on a real Łódź network: **network scenarios** (draw a new line,
@@ -67,6 +67,7 @@ Processing toolbox → **Easy-R5**:
 | Analysis | **Prepare population layer** | joins a GUS NSP 2021 sheet to census-tract geometry. |
 | Analysis | **Population overlay** | area-weighted population onto a hex grid (fractional, not rounded). |
 | Scenarios | **Build scenario** | a scenario file: new lines drawn as QGIS line features (each vertex a stop; speed, headway, service hours), existing routes removed, sped up / slowed down, or given a new headway. Feed it to the `SCENARIO` parameter (Advanced) of every matrix, accessibility, service-minutes, isochrone and 2SFCA run — nothing is rebuilt. |
+| Scenarios | **Export scenario to GTFS** | scenario file + GTFS folder → `before/` and `after/` feed folders, each ready for Build R5 network. New lines go into `easy_r5_scenario.zip` (frequency-based, every day). Only the changes Build scenario writes. |
 | Scenarios | **Compare scenarios** | two result layers of the same places, one field → `value_a`, `value_b`, `diff`, `pct_change`, `status` (better / worse / same), styled. Refuses to diff runs with different percentile / decay / window. |
 
 Isochrones are contoured **in QGIS** — R5 has no isochrone output (neither does r5r's or

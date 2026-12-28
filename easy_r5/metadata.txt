@@ -19,8 +19,8 @@ about=Runs the Conveyal R5 routing engine (v7.6, MIT) as a child process to
     RunCompetitiveAccessibility (2SFCA), SummarizeAccessibilityEquity,
     GenerateIsochrones, PreparePopulationLayer, PopulationOverlay. Scenarios:
     BuildScenario (new lines, removed / re-timed routes, applied by R5 in
-    memory), CompareScenarios.
-version=0.3.1
+    memory), ExportScenarioGtfs (before/after feeds), CompareScenarios.
+version=0.3.2
 author=Michal Kaczorowski
 email=michal.kaczorowsx@gmail.com
 repository=https://github.com/GISBoost/easy-R5
@@ -34,7 +34,11 @@ experimental=True
 deprecated=False
 hasProcessingProvider=yes
 hasTranslations=yes
-changelog=0.3.1
+changelog=0.3.2
+    * feat(scenarios): Export scenario to GTFS - saves a Build scenario file as a
+      before/ and an after/ folder of GTFS feeds, each usable by Build R5 network;
+      new lines go into their own frequency-based feed (#12).
+    0.3.1
     * fix(population): PreparePopulationLayer failed on every run with
       ImportError (_get_python_executable was removed from core/dependencies
       in 0.1 together with the pip fallback; the lazy import was left behind).

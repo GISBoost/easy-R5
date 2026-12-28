@@ -8,6 +8,7 @@ from .algorithms.check_transit_data import CheckTransitData
 from .algorithms.compare_scenarios import CompareScenarios
 from .algorithms.download_r5 import DownloadR5
 from .algorithms.download_realized_gtfs import DownloadRealizedGtfs
+from .algorithms.export_scenario_gtfs import ExportScenarioGtfs
 from .algorithms.generate_isochrones import GenerateIsochrones
 from .algorithms.population_overlay import PopulationOverlay
 from .algorithms.prepare_population_layer import PreparePopulationLayer
@@ -44,4 +45,5 @@ class EasyR5Provider(QgsProcessingProvider):
         self.addAlgorithm(PreparePopulationLayer())
         self.addAlgorithm(PopulationOverlay())
         self.addAlgorithm(BuildScenario())
+        self.addAlgorithm(ExportScenarioGtfs())
         self.addAlgorithm(CompareScenarios())
